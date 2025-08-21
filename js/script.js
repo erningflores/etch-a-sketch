@@ -19,13 +19,18 @@ divContainer.style.height = '97vh';
 divContainer.classList.add('div-container');
 document.body.appendChild(divContainer);
 
+function randomNumber(){
+    return Math.floor(Math.random() * 256);
+}
+
 function createDiv(str, size=6){
     const divInner = document.createElement('div');
-    console.log(`size: ${size}`);
+   // console.log(`size: ${size}`);
 
     divInner.style.width = `${size}vw`;
     divInner.style.height = `${size}vh`;
-    divInner.style.border = '1px solid blue';
+    divInner.style.border = '1px solid skyblue';
+    divInner.style.transition = 'border 0.5s ease-in-out';
     divInner.style.display = 'flex';
     divInner.style.alignItems = 'center';
     divInner.style.justifyContent = 'center';
@@ -38,7 +43,7 @@ function createMultipleDivs(num=16){
     for(let i=0; i<num; i++){
         for(let j=0; j<num; j++){
             let squareSide = Math.floor((97 / num));
-            console.log(`square side = ${squareSide}`);
+            //console.log(`square side = ${squareSide}`);
             createDiv(`${i},${j}`, squareSide);
         }
     }
@@ -68,14 +73,14 @@ button.addEventListener('click', () => {
 
 window.addEventListener('mouseover', event => {
     if(event.target.classList.contains('div-inner')){
-        event.target.style.backgroundColor = 'blue';
-        event.target.style.color = 'white';
+        event.target.style.backgroundColor = `rgb(${randomNumber()} ${randomNumber()} ${randomNumber()})`;
+        event.target.style.border = '3px solid blue';
     }
 });
 
 window.addEventListener('mouseout', event => {
     if(event.target.classList.contains('div-inner')){
-        event.target.style.backgroundColor = 'white';
-        event.target.style.color = 'black';
+        event.target.style.backgroundColor = 'initial';
+        event.target.style.border = '1px solid skyblue';
     }
 });

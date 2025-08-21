@@ -19,3 +19,33 @@ body{
     align-items: center;
     flex-wrap: wrap;
 }
+
+/*
+.div-inner{
+    border: 1px solid rgba(36, 36, 230, 0.934);
+    transition: border 0.5s ease-in-out;
+}
+
+@keyframes border-animation {
+    from{
+        border-width: 1px;
+        border-color: rgb(36, 36, 230, 0.934);
+    }
+    to{
+        border-width: 2px;
+        border-color: rgba(0, 0, 255, 0.363);
+    }
+}
+*/
+/*
+@keyframes border-animation {
+    to{
+        border-width: 3px;
+        border-color: rgba(0, 0, 255, 0.363);
+    }
+}
+
+.border-new{
+    animation: border-animation 1s forwards;
+}
+*/
